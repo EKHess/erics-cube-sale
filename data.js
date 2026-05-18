@@ -72,7 +72,7 @@ export const cubes = [
     {
         name: "Megaminx (Mefferts)",
         price: "FREE",
-        description: "From the brand that brought you the original Pyraminx, this Mefferts Megaminx is...genuienly really terrible. I wouldn't wish this puzzle on my worst Megaminx enemy (if I had one). Try it for yourself for a laugh, keep it if you want.",
+        description: "From the brand that brought you the original Pyraminx, this Mefferts Megaminx is...genuinely really terrible. I wouldn't wish this puzzle on my worst Megaminx enemy (if I had one). Try it for yourself for a laugh, keep it if you want.",
         image: "images/megaminx_mefferts.jpg",
         sold: false
     },
@@ -114,7 +114,7 @@ export const cubes = [
     {
         name: "Meffert's Challenge Ultamite Skewb",
         price: "$5 (or FREE)",
-        description: "If you're a fan of skewb, you'll love this. It's skewb...but ULTIMATE. This 12-sided dodecahedron takes the classic skewb puzzle and gives it an upgraded challenge. Super fun if you already solve skewb, as you'll be able to workout how to solve it without searching up instructions (hint: you do A LOT of sledgehammers, as usual). NOTE: One of the corner pieces falls out occassionally. It's not my fault, I sware. Seriously though, it doesn't affect the puzzle's functionality, but if it really bothers you, you can have it for free.",
+        description: "If you're a fan of skewb, you'll love this. It's skewb...but ULTIMATE. This 12-sided dodecahedron takes the classic skewb puzzle and gives it an upgraded challenge. Super fun if you already solve skewb, as you'll be able to workout how to solve it without searching up instructions (hint: you do A LOT of sledgehammers, as usual). NOTE: One of the corner pieces falls out occassionally. It's not my fault, I swear. Seriously though, it doesn't affect the puzzle's functionality, but if it really bothers you, you can have it for free.",
         image: "images/ultimate_skweb_mefferts.jpg",
         sold: false
     },
